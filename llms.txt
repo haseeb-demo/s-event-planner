@@ -1,0 +1,9 @@
+# /S Event Planner/
+
+Canonical Origin: https://haseeb-demo.github.io/s-event-planner
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/s-event-planner/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/s-event-planner/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/s-event-planner/robots.txt): Crawler rules and permissions.
